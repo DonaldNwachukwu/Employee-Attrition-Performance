@@ -14,7 +14,7 @@ The main objective of this project is to analyze employee data to understand the
 
 ## Dataset 📊 
 
-IBM HR Analytics Employee Attrition $ Performance
+IBM HR Analytics Employee Attrition & Performance
 
 ## Tools and Libraries📚  
 
