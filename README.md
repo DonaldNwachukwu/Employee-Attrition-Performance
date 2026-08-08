@@ -8,7 +8,7 @@ This project was completed as part of the Week 1 assignment for the Data Science
 
 Employee attrition creates financial and operational challenges. Replacing employees requires recruitment, onboarding, training, and time before new hires become fully productive. Organizations often struggle to identify why employees leave, which departments are most affected, and whether retention initiatives are effective. This project addresses those questions using data-driven analysis.
 
-## Objective
+## Objectives
 
 The main objective of this project is to analyze employee data to understand the factors contributing to attrition. By examining trends in key variables, the project aims to provide insights that can support better workforce planning and employee retention strategies.
 
